@@ -1,7 +1,7 @@
 {
   "id": "neodex.frappe",
   "name": "Test de frappe",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "author": "NDesumeur",
   "description": "Mesure ta vitesse de frappe : tape les mots affichés, le chrono démarre à la première lettre et les fautes s'allument en rouge. Modes au temps (15 s à 2 min) ou aux mots (25 ou 50), option ponctuation et majuscules, résultat en mots par minute avec vitesse brute et précision, record par mode et graphique de tes 20 dernières parties. Nouveau style pixel art, texte à taper bien gros qui suit la taille de la fenêtre, et les touches que tu rates le plus colorées sur le clavier.",
   "icon": "icon.png",
@@ -67,7 +67,8 @@
       "nom": "Meilleure vitesse",
       "sens": "haut",
       "format": "nombre",
-      "unite": "mots/min"
+      "unite": "mots/min",
+      "mondial": true
     },
     {
       "id": "precision",
