@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.frappe",
   "repo": "NDesumeur/neodex-plugin-frappe",
-  "version": "1.5.0",
-  "sha256": "e8bf8ced38372597be2938a3f1cb19504101b8a36b28bbbaca04ea779a4d24dc",
-  "approvedAt": "2026-11-25T17:16:42.268Z",
+  "version": "1.5.1",
+  "sha256": "673e251e7f392f446f139da545dd1b09c7c1d4407e7ce09e40a6f53f47c5531c",
+  "approvedAt": "2026-12-03T13:21:54.331Z",
   "neobase": ">=4.0.0",
-  "signature": "9NjNU+bj+KcqBTXneGZRIIUSOlN0RmeZ4FGTvq5yqJLBLQhRYE5qpfP9XShNmaPRRRibGWjCnPS1DmJsm5aDDw=="
+  "signature": "v+4HIxs7P2ut2TVtJfgiSdjEVN7Knhm7VBvTUMinvsy/sQYjmieBLmavmFFoMck4nfcA+Sau+reLq8ics1WXBw=="
 }
